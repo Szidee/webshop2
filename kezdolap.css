@@ -4,7 +4,7 @@ body{
 
 main{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 5fr;
     grid-template-areas:    "h h"
                             "n n"
                             "as ar"
@@ -22,6 +22,11 @@ nav {
 article {
     grid-area: ar;
     border: 1px solid black;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+    gap: 10px;
+    padding: 10px;
 }
 aside {
     grid-area: as;
@@ -30,4 +35,17 @@ aside {
 footer {
     grid-area: f;
     border: 1px solid black;
+}
+
+@media (max-width: 600px) {
+    main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:    "h"
+                            "n"
+                            "as"
+                            "ar"
+                            "f";
+}
+
 }
