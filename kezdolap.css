@@ -45,8 +45,8 @@ nav ul{
     display: grid;
     grid-template-columns: auto auto 1fr auto;
     justify-content: left;
-    gap: 10px;          /* Távolság a Kezdőlap és Rólunk között */
-    list-style: none;   /* Eltünteti a fekete pöttyöket (•) */
+    gap: 10px;
+    list-style: none;
     padding: 0;
 }
 
@@ -84,6 +84,9 @@ section{
 aside {
     grid-area: as;
     color: white;
+    background-color: rgba(107, 107, 107, 0.3);
+    border: 1px solid rgba(107, 107, 107, 0.3);
+    border-radius: 10px;
     
 }
 
