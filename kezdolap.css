@@ -1,5 +1,14 @@
 body{
-    background-color: rgb(255, 212, 156);
+    min-height: 100vh;
+    background-image: url("kepek/hatter.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+@font-face {
+    font-family: Cocogoose;
+    src: url(Cocogoose-Pro-Darkmode-Italic-trial.ttf);
 }
 
 main{
@@ -13,28 +22,44 @@ main{
 
 header {
     grid-area: h;
+    text-align: center;
+    padding: 10px;
+    font-size: 35px;
+    font-family: Cocogoose;
+    background-color: rgb(206, 206, 206);
     border: 1px solid black;
+    border-radius: 10px;
 }
+
 nav {
     grid-area: n;
-    border: 1px solid black;
+
 }
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
 article {
     grid-area: ar;
-    border: 1px solid black;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     text-align: center;
     gap: 10px;
     padding: 10px;
+    color: white;
 }
+
 aside {
     grid-area: as;
-    border: 1px solid black;
+    color: white;
+    
 }
+
 footer {
     grid-area: f;
-    border: 1px solid black;
+    color: white;
 }
 
 @media (max-width: 600px) {
