@@ -27,3 +27,14 @@ footer {
     grid-area: f;
     border: 2px solid black;
 }
+@media (max-width: 800px) {
+      main {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "h"
+            "n"
+            "ar" 
+            "as"
+            "f";
+    }
+}
