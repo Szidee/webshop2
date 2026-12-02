@@ -20,6 +20,10 @@ main{
                             "f f";
 }
 
+section image{
+    max-width: 100%;
+}
+
 header {
     grid-area: h;
     text-align: center;
@@ -37,15 +41,18 @@ nav {
     
 }
 
-ul{
-    display: flex;
-    align-items: center;
+nav ul{
+    display: grid;
+    grid-template-columns: auto auto 1fr auto;
+    justify-content: left;
     gap: 10px;          /* Távolság a Kezdőlap és Rólunk között */
     list-style: none;   /* Eltünteti a fekete pöttyöket (•) */
     padding: 0;
 }
 
-a{
+
+
+nav a{
     text-decoration: none;
     color: white;
     background-color: rgba(107, 107, 107, 0.3);
@@ -62,6 +69,13 @@ article {
     gap: 10px;
     padding: 10px;
     color: white;
+}
+
+section{
+    background-color: rgba(107, 107, 107, 0.3);
+    border: 1px solid rgba(107, 107, 107, 0.3);
+    border-radius: 5px;
+    
 }
 
 aside {
@@ -84,6 +98,10 @@ footer {
                             "as"
                             "ar"
                             "f";
+}
+
+article {
+    grid-template-columns: 1fr 1fr;
 }
 
 }
