@@ -27,6 +27,24 @@ header {
     color: white;
 }
 
+
+
+nav {
+    grid-area: n;
+    
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: auto auto 1fr auto;
+    justify-content: left;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+
+
 nav a{
     text-decoration: none;
     color: white;
@@ -49,11 +67,10 @@ th, td {
 }
 
 th {
-  background-color: #f2f2f2;
+  background-color: #852bfc;
 }
 
 section#rolunk {
-  background-color: #fafafa;
   text-align: left;
 }
 
@@ -63,6 +80,5 @@ section#rolunk h2 {
 }
 
 footer {
-  background-color: #f2f2f2;
   font-size: 0.9rem;
 }
