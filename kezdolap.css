@@ -17,7 +17,7 @@ body{
 
 main{
     display: grid;
-    grid-template-columns: 1fr 5fr;
+    grid-template-columns: 1fr 10fr;
     grid-template-areas:    "h h"
                             "n n"
                             "as ar"
@@ -26,16 +26,6 @@ main{
 
 section img{
     width: 100%;
-}
-
-section a{
-    text-decoration: none;
-    color: white;
-    background-color: rgba(107, 107, 107, 0.3);
-    border: 1px solid rgba(107, 107, 107, 0.3);
-    border-radius: 10px;
-    padding: 8px;
-    font-size: 20px;
 }
 
 header {
@@ -64,7 +54,10 @@ nav ul{
     padding: 0;
 }
 
+aside ul{
+    list-style: none;
 
+}
 
 nav a{
     text-decoration: none;
@@ -74,10 +67,30 @@ nav a{
     border-radius: 10px;
     padding: 5px;
 }
-a:hover {
+nav a:hover {
     background-color: white;
     color: black;
 }
+
+article a:hover {
+    background-color: white;
+    color: black;
+}
+
+aside a{
+    text-decoration: none;
+}
+
+section a{
+    text-decoration: none;
+    color: white;
+    background-color: rgba(107, 107, 107, 0.3);
+    border: 1px solid rgba(107, 107, 107, 0.3);
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 20px;
+}
+
 article {
     grid-area: ar;
     display: grid;
@@ -88,7 +101,7 @@ article {
     color: white;
 }
 
-section{
+article section{
     background-color: rgba(107, 107, 107, 0.3);
     border: 1px solid rgba(107, 107, 107, 0.3);
     border-radius: 5px;
@@ -104,6 +117,8 @@ aside {
     border-radius: 10px;
     
 }
+
+
 
 footer {
     grid-area: f;
