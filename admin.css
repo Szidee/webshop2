@@ -66,6 +66,7 @@ table {
   margin-bottom: -1px;
 }
 
+
 th, td {
   border: 1px solid #0a0101;
   padding: 12px;
@@ -75,6 +76,7 @@ th, td {
 
 th {
   background-color: #852bfc;
+  text-align: center;
 }
 
 table th:nth-child(4),
@@ -90,7 +92,7 @@ table td:nth-child(5) {
   max-width: 320px;
   white-space: normal;
   word-wrap: break-word;
-  text-align: left;
+  text-align: center;
   padding: 12px;
   line-height: 1.4;
 }
