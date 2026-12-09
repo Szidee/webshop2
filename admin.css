@@ -1,0 +1,96 @@
+body{
+    min-height: 100vh;
+    background-image: url("kepek/hatter.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+main {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    padding: 20px;
+}
+
+
+header {
+    grid-area: h;
+    text-align: center;
+    padding: 10px;
+    font-size: 35px;
+    font-family: Cocogoose;
+    background-color: rgba(107, 107, 107, 0.3);
+    border: 1px solid rgba(107, 107, 107, 0.3);
+    border-radius: 10px;
+    color: white;
+}
+
+
+
+nav {
+    grid-area: n;
+    
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: auto auto 1fr auto;
+    justify-content: left;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+
+
+nav a{
+    text-decoration: none;
+    color: white;
+    background-color: rgba(107, 107, 107, 0.3);
+    border: 1px solid rgba(107, 107, 107, 0.3);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: -1px;
+}
+
+th, td {
+  border: 1px solid #0a0101;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #852bfc;
+}
+
+table th:nth-child(4),
+table td:nth-child(4) {
+  width: 260px;
+  max-width: 260px;
+  white-space: normal;
+  word-wrap: break-word;
+  text-align: left;
+  padding: 12px;
+  line-height: 1.4;
+}
+
+
+section#rolunk {
+  text-align: left;
+}
+
+section#rolunk h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+footer {
+  font-size: 0.9rem;
+}
