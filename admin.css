@@ -54,8 +54,14 @@ nav a{
     padding: 5px;
 }
 
+a:hover {
+    background-color: white;
+    color: black;
+}
+
 table {
-  width: 100%;
+  width: auto;
+  table-layout: fixed;
   border-collapse: collapse;
   margin-bottom: -1px;
 }
@@ -73,8 +79,15 @@ th {
 
 table th:nth-child(4),
 table td:nth-child(4) {
-  width: 260px;
-  max-width: 260px;
+  width: 110px;
+  max-width: 110px;
+  text-align: center;
+}
+
+table th:nth-child(5),
+table td:nth-child(5) {
+  width: 320px;
+  max-width: 320px;
   white-space: normal;
   word-wrap: break-word;
   text-align: left;
