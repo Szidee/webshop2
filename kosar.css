@@ -59,7 +59,7 @@ article {
     flex-direction: column;
     align-items: flex-end;
     gap: 15px;
-    background-image: url("kepek/hatter.jpg")
+    background-color: rgba(107, 107, 107, 0.3);
 }
 .kosar {
     width: 100%;
@@ -150,7 +150,8 @@ article {
 }
 aside {
     grid-area: as;
-    background-image: url("kepek/hatter.jpg");
+    background-color: rgba(107, 107, 107, 0.3);
+    border-left: 3px solid white;
     padding: 25px;
     padding-top: 83px;
 }
