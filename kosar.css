@@ -101,7 +101,19 @@ article {
 .termek:hover img {
     border: 2px solid darkblue;
 }  
-
+.gomb {
+    background-color: darkblue;
+    color: white;
+    width: 400px;
+    text-align: left;
+}
+.gomb::after {
+    background-color: darkblue;
+    color: white;
+    width: 400px;
+    text-align: left;
+    height: 50px;
+}
 .szoveg {
     flex: 1;
     padding: 10px;
