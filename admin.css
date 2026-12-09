@@ -61,7 +61,7 @@ table {
 }
 
 th, td {
-  border: 1px solid #333;
+  border: 1px solid #0a0101;
   padding: 12px;
   text-align: center;
 }
@@ -69,6 +69,18 @@ th, td {
 th {
   background-color: #852bfc;
 }
+
+table th:nth-child(4),
+table td:nth-child(4) {
+  width: 260px;
+  max-width: 260px;
+  white-space: normal;
+  word-wrap: break-word;
+  text-align: left;
+  padding: 12px;
+  line-height: 1.4;
+}
+
 
 section#rolunk {
   text-align: left;
