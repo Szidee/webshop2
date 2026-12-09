@@ -17,6 +17,10 @@
 
  ![Tux, the Linux mascot](/drotvazak/kezdolap.png)
 
+ ## Kezdőlap ábrája telefonon
+
+![Tux, the Linux mascot](/drotvazak/telefon_kezdolap.jpg)
+
  ## Kosár felépítése
 
 - Termék(ek) megjelenitése
