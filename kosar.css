@@ -73,6 +73,7 @@ article {
     border-radius: 50px;
     text-align: center;
 }
+
 .termek {
     width: 100%;
     max-width: 500px; 
@@ -92,13 +93,38 @@ article {
     border-radius: 10px;
     border: 2px solid white;
 }
+
+.termek:hover {
+    background-color: rgb(255, 255, 255);
+    color: darkblue;
+}
+.termek:hover img {
+    border: 2px solid darkblue;
+}  
+
 .szoveg {
     flex: 1;
     padding: 10px;
 }
 aside {
     grid-area: as;
-    background-image: url("kepek/hatter.jpg")
+    background-image: url("kepek/hatter.jpg");
+    padding: 25px;
+    padding-top: 83px;
+}
+.tadatok {
+    width: 100%;
+    max-width: 400px; 
+    min-height: 50px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: darkblue;
+}
+.egy {
+    color: rgb(150, 146, 95);
+    font-size: 13px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(150, 146, 95);
 }
 footer {
     grid-area: f;
