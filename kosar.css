@@ -100,20 +100,50 @@ article {
 }
 .termek:hover img {
     border: 2px solid darkblue;
-}  
-.gomb {
+}
+.lenyilo-doboz {
+  width: 400px;
+  color: white;
+  font-family: sans-serif;
+}
+.sum {
     background-color: darkblue;
     color: white;
-    width: 400px;
-    text-align: left;
+    padding: 12px 15px;
+    border: 1px solid white;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
 }
-.gomb::after {
-    background-color: darkblue;
-    color: white;
-    width: 400px;
-    text-align: left;
-    height: 50px;
+.sum::-webkit-details-marker {
+  display: none;
 }
+.jobb-oldal {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.tartalom {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  color: #ffffff;
+  border-bottom: 1px solid white ;
+}
+.tartalom ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: right;
+}
+.tartalom li {
+  margin-bottom: 6px;
+}
+
 .szoveg {
     flex: 1;
     padding: 10px;
@@ -137,6 +167,29 @@ aside {
     font-size: 13px;
     padding-bottom: 10px;
     border-bottom: 1px solid rgb(150, 146, 95);
+}
+.baljobb {
+    display: grid;
+    grid-template-columns: auto auto
+}
+.bal {
+    text-align: left;
+}
+.jobb {
+    text-align: right;
+}
+.gomb {
+    border: 1px solid white;
+    background-color: white;
+    color: darkblue;
+    font-family: comic;
+    font-size: 40px;
+    text-align: center;
+    width: 400px;
+}
+.gomb:hover {
+    background-color: grey;
+    border: 1px solid grey;
 }
 footer {
     grid-area: f;
